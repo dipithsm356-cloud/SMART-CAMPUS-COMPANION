@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Navigation - Smart Campus Companion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- navigation bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-title">Smart Campus Companion</div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="updates.html">Updates</a>
+        <a class="active" href="navigation.html">Navigation</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="report.html">Report Issue</a>
+        <a href="management.html">Management</a>
+        <a href="about.html">About Project</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1>Campus Navigation</h1>
+
+    <div class="search-box">
+      <input type="text" id="locationSearch" placeholder="Search location name">
+      <select id="locationType">
+        <option value="All">All Types</option>
+        <option value="Classroom">Classroom</option>
+        <option value="Lab">Lab</option>
+        <option value="Department">Department</option>
+        <option value="Other">Other</option>
+      </select>
+      <button type="button" id="searchLocationButton">Search</button>
+    </div>
+
+    <div id="locationResults"></div>
+
+    <h2>Simple Campus Map</h2>
+    <p class="small-text">Sample map for project demonstration</p>
+    <div class="campus-map">
+      <div class="map-box block-a">Block A</div>
+      <div class="map-box block-b">Block B</div>
+      <div class="map-box block-c">Block C</div>
+      <div class="map-box library">Library</div>
+      <div class="map-box canteen">Canteen</div>
+      <div class="map-box ground">Ground</div>
+    </div>
+  </main>
+
+  <!-- footer -->
+  <footer>
+    Smart Campus Companion | Introduction to Design Thinking | School of CSE, REVA University
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

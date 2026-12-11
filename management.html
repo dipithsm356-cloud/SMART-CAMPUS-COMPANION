@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Management Dashboard - Smart Campus Companion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- navigation bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-title">Smart Campus Companion</div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="updates.html">Updates</a>
+        <a href="navigation.html">Navigation</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="report.html">Report Issue</a>
+        <a class="active" href="management.html">Management</a>
+        <a href="about.html">About Project</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1>Management Dashboard (Campus Staff)</h1>
+    <p class="small-text">This page is for campus management only (login not added in this version).</p>
+
+    <div class="counter-container">
+      <div class="counter-card">
+        <h2 id="totalReports">0</h2>
+        <p>Total Reports</p>
+      </div>
+      <div class="counter-card">
+        <h2 id="pendingReports">0</h2>
+        <p>Pending</p>
+      </div>
+      <div class="counter-card">
+        <h2 id="resolvedReports">0</h2>
+        <p>Resolved</p>
+      </div>
+    </div>
+
+    <div id="reportTableArea"></div>
+  </main>
+
+  <!-- footer -->
+  <footer>
+    Smart Campus Companion | Introduction to Design Thinking | School of CSE, REVA University
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

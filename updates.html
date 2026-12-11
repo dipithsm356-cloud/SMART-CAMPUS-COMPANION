@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Updates - Smart Campus Companion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- navigation bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-title">Smart Campus Companion</div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a class="active" href="updates.html">Updates</a>
+        <a href="navigation.html">Navigation</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="report.html">Report Issue</a>
+        <a href="management.html">Management</a>
+        <a href="about.html">About Project</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1>Campus Updates</h1>
+
+    <div class="filter-box">
+      <label for="updateFilter">Filter by category:</label>
+      <select id="updateFilter">
+        <option value="All">All</option>
+        <option value="Announcement">Announcement</option>
+        <option value="Academic">Academic</option>
+        <option value="Timetable Change">Timetable Change</option>
+      </select>
+    </div>
+
+    <!-- sample campus announcements -->
+    <div id="updateList">
+      <div class="update-card" data-category="Timetable Change">
+        <h3>Timetable change: Design Thinking class moved to Room 204</h3>
+        <p><b>Date:</b> 12 December 2026 | <b>Category:</b> Timetable Change</p>
+        <p>The Design Thinking class scheduled for Friday will be held in Block A, Room 204.</p>
+      </div>
+      <div class="update-card" data-category="Academic">
+        <h3>Mid-semester exam schedule released</h3>
+        <p><b>Date:</b> 10 December 2026 | <b>Category:</b> Academic</p>
+        <p>Students can check the examination notice board for subject-wise dates and room numbers.</p>
+      </div>
+      <div class="update-card" data-category="Announcement">
+        <h3>Library timing extended during exams</h3>
+        <p><b>Date:</b> 8 December 2026 | <b>Category:</b> Announcement</p>
+        <p>The library will remain open until 8:00 PM during the mid-semester examination period.</p>
+      </div>
+      <div class="update-card" data-category="Academic">
+        <h3>Assignment submission deadline extended</h3>
+        <p><b>Date:</b> 7 December 2026 | <b>Category:</b> Academic</p>
+        <p>The Introduction to Design Thinking assignment submission is extended to 15 December.</p>
+      </div>
+      <div class="update-card" data-category="Announcement">
+        <h3>Campus cultural event registration open</h3>
+        <p><b>Date:</b> 5 December 2026 | <b>Category:</b> Announcement</p>
+        <p>Students interested in the annual cultural event can register at the Student Activity Centre.</p>
+      </div>
+      <div class="update-card" data-category="Timetable Change">
+        <h3>Friday lab session moved to Computer Lab 3</h3>
+        <p><b>Date:</b> 4 December 2026 | <b>Category:</b> Timetable Change</p>
+        <p>The CSE practical session originally planned in Lab 2 has been moved to Computer Lab 3.</p>
+      </div>
+      <div class="update-card" data-category="Academic">
+        <h3>Project review schedule published</h3>
+        <p><b>Date:</b> 2 December 2026 | <b>Category:</b> Academic</p>
+        <p>Second-year project review dates will be announced through the department notice board.</p>
+      </div>
+      <div class="update-card" data-category="Announcement">
+        <h3>Sports Ground maintenance notice</h3>
+        <p><b>Date:</b> 1 December 2026 | <b>Category:</b> Announcement</p>
+        <p>The sports ground will be closed from 2:00 PM to 5:00 PM for routine maintenance.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- footer -->
+  <footer>
+    Smart Campus Companion | Introduction to Design Thinking | School of CSE, REVA University
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

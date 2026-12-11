@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Facility Information - Smart Campus Companion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- navigation bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-title">Smart Campus Companion</div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="updates.html">Updates</a>
+        <a href="navigation.html">Navigation</a>
+        <a class="active" href="facilities.html">Facilities</a>
+        <a href="report.html">Report Issue</a>
+        <a href="management.html">Management</a>
+        <a href="about.html">About Project</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1>Facility Information</h1>
+
+    <div class="filter-box">
+      <label for="facilityFilter">Filter by status:</label>
+      <select id="facilityFilter">
+        <option value="All">All</option>
+        <option value="Available">Available</option>
+        <option value="Busy">Busy</option>
+        <option value="Under Maintenance">Under Maintenance</option>
+      </select>
+    </div>
+
+    <div class="table-box">
+      <table id="facilityTable">
+        <thead>
+          <tr>
+            <th>Facility</th>
+            <th>Location</th>
+            <th>Timings</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-status="Available"><td>Library</td><td>Block C, 1st Floor</td><td>8:00 AM - 8:00 PM</td><td><span class="status available">Available</span></td></tr>
+          <tr data-status="Busy"><td>Computer Lab</td><td>Block B, 2nd Floor</td><td>9:00 AM - 5:00 PM</td><td><span class="status busy">Busy</span></td></tr>
+          <tr data-status="Available"><td>Canteen</td><td>Near Ground Entrance</td><td>8:00 AM - 6:00 PM</td><td><span class="status available">Available</span></td></tr>
+          <tr data-status="Available"><td>Seminar Hall</td><td>Block A, 3rd Floor</td><td>9:00 AM - 6:00 PM</td><td><span class="status available">Available</span></td></tr>
+          <tr data-status="Busy"><td>Sports Ground</td><td>South Side</td><td>6:00 AM - 7:00 PM</td><td><span class="status busy">Busy</span></td></tr>
+          <tr data-status="Under Maintenance"><td>Water Purifier (Block B)</td><td>Block B, Ground Floor</td><td>24 Hours</td><td><span class="status maintenance">Under Maintenance</span></td></tr>
+          <tr data-status="Available"><td>Washroom (Block A)</td><td>Block A, All Floors</td><td>24 Hours</td><td><span class="status available">Available</span></td></tr>
+          <tr data-status="Busy"><td>Wi-Fi Zone</td><td>Library and Blocks</td><td>24 Hours</td><td><span class="status busy">Busy</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small-text">Note: Status is based on sample data and reported issues.</p>
+  </main>
+
+  <!-- footer -->
+  <footer>
+    Smart Campus Companion | Introduction to Design Thinking | School of CSE, REVA University
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
